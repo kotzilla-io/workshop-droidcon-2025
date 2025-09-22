@@ -57,7 +57,7 @@ secrets = "2.0.1"
 truth = "1.4.2"
 turbine = "1.1.0"
 # Koin
-koin = "4.0.4"
+koin = "4.1.1"
 kotzilla = "1.2.2"
 
 [bundles]
