@@ -25,6 +25,7 @@ To fully make the project work:
 2. [Register your application](https://console.kotzilla.io/onboarding) with the following information:
    - Application Name: `Now in Android`
    - Application package: `com.google.samples.apps.nowinandroid.demo.debug`
+   - Application type: `Android Compose`
 3. In the next step of the onboarding, simply download the kotzilla.json file and skip the remaining steps, as the Koin and Kotzilla libraries are already included in this project.
 4. Put your `kotzilla.json` file inside the `app` folder  
 
