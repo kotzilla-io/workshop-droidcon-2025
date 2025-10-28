@@ -137,7 +137,7 @@ dependencies {
 
     //firebase
     //https://console.firebase.google.com/u/0/project/nowinandroid-koin/crashlytics/app/android:com.google.samples.apps.nowinandroid.demo.debug/issues?state=open&time=last-seven-days&types=crash&tag=all&sort=eventCount
-    implementation(platform("com.google.firebase:firebase-bom:34.1.0"))
+    implementation(platform("com.google.firebase:firebase-bom:34.4.0"))
     implementation("com.google.firebase:firebase-analytics")
 }
 
