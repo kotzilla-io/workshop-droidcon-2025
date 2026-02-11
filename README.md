@@ -14,7 +14,7 @@ You can find the original [readme](https://github.com/android/nowinandroid/blob/
 This workshop showcases three key technologies working together:
 
 - **[Koin Framework](https://insert-koin.io/)**: The pragmatic and lightweight dependency injection framework for Kotlin
-- **[Koin IntelliJ Plugin](https://plugins.jetbrains.com/plugin/10671-koin)**: Static analysis tools that help detect DI configuration issues directly in your IDE during development and integrate with the Kotzilla Platform
+- **[Koin IntelliJ Plugin](https://plugins.jetbrains.com/plugin/26131-koin-dependency-injection-official-)**: Static analysis tools that help detect DI configuration issues directly in your IDE during development and integrate with the Kotzilla Platform
 - **[Kotzilla Platform](https://kotzilla.io/)**: AI Performance Monitoring Platform for Koin. Catch crashes and performance issues in your apps, and fix them with contextual prompts for any coding assistant
 
 # Setup and Sign-Up
